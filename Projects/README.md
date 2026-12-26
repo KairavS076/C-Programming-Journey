@@ -1,28 +1,19 @@
 # C Programming Projects
 
-This folder contains beginner-level projects developed while learning C programming.
-
-These projects help apply programming fundamentals to practical problems and improve logical thinking.
+This folder contains beginner-level C programming projects developed as part of my learning journey.
 
 ## Projects
 
-### 1. C Programming Project
+### 1. PROJECT_1_C_PROG
 
-A beginner-level C program created as part of my programming practice.
+A beginner-level C programming project created to practise applying fundamental programming concepts.
 
-**Language:** C
-
-## Concepts Practised
-
-- Basic C syntax
-- Variables and data types
-- Input and output
-- Conditional statements
-- Programming logic
+- **Language:** C
+- **Source file:** `PROJECT_1_C_PROG.c`
 
 ## Purpose
 
-The aim of this folder is to document practical projects developed during my C programming learning journey.
+This project section documents practical applications of C programming concepts and provides a place to organise projects developed while learning.
 
 ---
 
