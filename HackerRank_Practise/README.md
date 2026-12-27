@@ -1,24 +1,21 @@
 # HackerRank Practice
 
-This folder contains C programming exercises attempted on HackerRank as part of my regular programming practice.
+This folder contains C programming solutions written while practising coding challenges on HackerRank.
 
-The exercises help develop problem-solving ability, logical thinking and familiarity with coding-based questions.
+The exercises focus on applying programming fundamentals, improving logical thinking and developing problem-solving skills.
 
-## Practice Overview
+## Practice Areas
 
 - C programming challenges
-- Basic problem-solving exercises
-- Logical and mathematical problems
-- Practice through coding questions
+- Basic mathematical problems
+- Conditional statements and loops
+- Logical problem-solving
+- Implementation of programming concepts
 
-## Purpose
-
-The goal is to improve programming fundamentals by solving problems independently and learning to approach different problem statements.
-
-## Language Used
+## Language
 
 - C Programming
 
----
+## Purpose
 
-Part of my ongoing programming practice and learning journey.
+This collection documents my HackerRank practice and provides a record of the problems I have worked on while strengthening my programming fundamentals.
