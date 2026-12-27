@@ -1,30 +1,48 @@
 # C Programming Practice
 
-This folder contains C programs written while learning and practising fundamental concepts of C programming.
+This folder contains C programs written while learning and practising the fundamental concepts of the C programming language.
 
-The programs cover basic syntax, programming logic and commonly used concepts through small exercises.
+The exercises focus on understanding programming syntax, developing logical thinking and applying concepts through small programs.
 
 ## Topics Covered
 
+### Programming Fundamentals
 - Variables and data types
+- Input and output operations
+- Operators and expressions
+
+### Control Structures
 - Conditional statements
-- Loops
-- Functions and recursion
-- Arrays
-- Strings and string functions
-- Pointers and call by reference
+- Loops and iteration
+- Pattern printing
+
+### Functions and Recursion
+- User-defined functions
+- Recursive functions
+- Call by reference
+
+### Arrays and Strings
+- Array operations
+- String handling
+- Standard string functions
+
+### Advanced Fundamentals
+- Pointers
 - Structures and unions
-- Type definitions (`typedef`)
-- Basic mathematical and logical problems
+- `typedef`
 
-## Purpose
+### Problem-Solving Exercises
+- Prime number
+- Armstrong number
+- Palindrome
+- Factorial and Fibonacci series
+- Number reversal
+- Leap year and other basic problems
 
-The aim of these exercises is to strengthen programming fundamentals, improve logical thinking and gain hands-on experience with C.
-
-## Language Used
+## Language
 
 - C Programming
 
----
+## Purpose
 
-Part of my ongoing C programming learning journey.
+These programs serve as hands-on practice for strengthening my understanding of C programming fundamentals and building problem-solving skills.
