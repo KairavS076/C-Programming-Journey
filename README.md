@@ -1,43 +1,59 @@
 # C Programming Journey
 
-This repository documents my learning and practice of **C programming**, starting with fundamental concepts and gradually exploring problem-solving exercises and beginner-level projects.
+This repository contains my C programming practice and beginner-level projects developed while learning the fundamentals of the C language.
 
-It serves as a record of my programming practice and learning progress.
+It documents my progress through programming exercises, problem-solving questions and practical implementations of core concepts.
 
 ## Repository Structure
 
-### 1. Practise
+| Folder | Description |
+|---|---|
+| [Practise](./Practise/) | Programs covering fundamental C programming concepts and logic-building exercises. |
+| [HackerRank Practise](./HackerRank_Practise/) | Solutions to C programming challenges attempted on HackerRank. |
+| [Projects](./Projects/) | Beginner-level projects developed using C programming. |
 
-Contains C programs written while learning and practising fundamental programming concepts.
+## Topics Covered
 
-Topics include:
-- Variables and data types
-- Conditional statements
-- Loops
+- C fundamentals, variables and data types
+- Conditional statements and loops
 - Functions and recursion
 - Arrays and strings
-- Pointers
-- Structures and unions
-- Basic problem-solving exercises
+- Pointers and call by reference
+- Structures, unions and `typedef`
+- Number-based and mathematical problems
+- Pattern printing
+- Problem-solving exercises
 
-[Explore Practise](./Practise/)
+## Tools and Technologies
 
-### 2. HackerRank Practise
+- **Programming Language:** C
+- **Compiler:** GCC
+- **Development Environment:** Visual Studio Code / other C-compatible IDEs
 
-Contains programming exercises attempted on HackerRank to improve logical thinking and problem-solving skills.
+## Compiling and Running
 
-[Explore HackerRank Practise](./HackerRank_Practise/)
+Make sure a C compiler such as GCC is installed.
 
-### 3. Projects
+Compile a program:
 
-Contains beginner-level C programming projects developed as part of my learning journey.
+```bash
+gcc filename.c -o program
+```
 
-[Explore Projects](./Projects/)
+Run on Windows:
 
-## Language Used
+```bash
+program.exe
+```
 
-- C Programming
+Run on Linux/macOS:
 
-## About This Repository
+```bash
+./program
+```
 
-This is an ongoing learning repository. I will continue adding practice programs, solving new problems and improving my understanding of C programming.
+## About
+
+This repository is primarily a record of my C programming learning journey. The programs and exercises are organised into separate folders to make them easier to explore and maintain.
+
+I will continue improving my programming fundamentals through consistent practice and small projects.
