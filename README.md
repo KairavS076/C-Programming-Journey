@@ -1,16 +1,16 @@
 # C Programming Journey
 
-This repository contains my C programming practice and beginner-level projects developed while learning the fundamentals of the C language.
+A collection of C programming exercises and beginner-level projects developed while learning the fundamentals of the C language.
 
-It documents my progress through programming exercises, problem-solving questions and practical implementations of core concepts.
+This repository documents my practice in programming concepts, logical problem-solving and basic implementation through small programs.
 
 ## Repository Structure
 
 | Folder | Description |
 |---|---|
-| [Practise](./Practise/) | Programs covering fundamental C programming concepts and logic-building exercises. |
-| [HackerRank Practise](./HackerRank_Practise/) | Solutions to C programming challenges attempted on HackerRank. |
-| [Projects](./Projects/) | Beginner-level projects developed using C programming. |
+| [Practise](./Practise/) | Programs covering C fundamentals, functions, recursion, arrays, strings, pointers and other programming concepts. |
+| [HackerRank_Practise](./HackerRank_Practise/) | C solutions from coding exercises and problem-solving practice on HackerRank. |
+| [Projects](./Projects/) | Beginner-level projects developed using C. |
 
 ## Topics Covered
 
@@ -20,19 +20,17 @@ It documents my progress through programming exercises, problem-solving question
 - Arrays and strings
 - Pointers and call by reference
 - Structures, unions and `typedef`
-- Number-based and mathematical problems
+- Mathematical and number-based problems
 - Pattern printing
-- Problem-solving exercises
+- Basic problem-solving exercises
 
-## Tools and Technologies
+## Language
 
-- **Programming Language:** C
-- **Compiler:** GCC
-- **Development Environment:** Visual Studio Code / other C-compatible IDEs
+- **C Programming**
 
 ## Compiling and Running
 
-Make sure a C compiler such as GCC is installed.
+Programs can be compiled using a C compiler such as GCC.
 
 Compile a program:
 
@@ -54,6 +52,10 @@ Run on Linux/macOS:
 
 ## About
 
-This repository is primarily a record of my C programming learning journey. The programs and exercises are organised into separate folders to make them easier to explore and maintain.
+This repository is a record of my learning and practice in C programming. Programs are organised into separate folders to make the collection easier to explore and maintain.
 
-I will continue improving my programming fundamentals through consistent practice and small projects.
+I will continue adding exercises and improving my programming fundamentals through consistent practice.
+
+---
+
+*Learning through practice, implementation and problem-solving.*
